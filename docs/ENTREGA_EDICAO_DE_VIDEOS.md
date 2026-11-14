@@ -1,5 +1,8 @@
 # Entrega local — edição de vídeos curtos
 
+> Registro da primeira entrega. Para a revisão com vídeo C e redes sociais, consulte
+> [REVISAO_VIDEOS_REDES.md](REVISAO_VIDEOS_REDES.md).
+
 Implementação em `codex/edicao-de-videos`, sem push, deploy ou publicação. A `main` não foi modificada.
 Plano original localizado em `C:\FZF\miniportifolio\LANDING_PAGE_PLANO.md` e copiado para esta pasta.
 

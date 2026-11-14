@@ -35,7 +35,7 @@ with sync_playwright() as p:
   page.keyboard.press('Tab'); assert page.locator('.skip-link').evaluate('(el)=>el===document.activeElement')
   page.keyboard.press('Enter'); assert page.evaluate('location.hash')=='#conteudo'
   page.locator('summary').first.focus();page.keyboard.press('Enter'); assert page.locator('details').first.get_attribute('open') is not None
-  v=page.locator('video');v.scroll_into_view_if_needed()
+  v=page.locator('video').first;v.scroll_into_view_if_needed()
   v.evaluate('(v)=>v.play()');page.wait_for_function('document.querySelector("video").currentTime > 0.5')
   assert v.evaluate('(v)=>v.videoWidth')==1080
   page.locator('#contact-form').scroll_into_view_if_needed()

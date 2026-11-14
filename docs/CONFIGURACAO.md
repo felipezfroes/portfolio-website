@@ -263,8 +263,12 @@ O site tem duas versões independentes e indexáveis, cada uma com suas própria
 - Links diretos para a home: `/?assunto=video#contato` e `/en/?topic=video#contact`.
 - Estilos específicos: `css/video-editing.css`; comportamento do player: `js/video-cards.js`.
 - Vídeo A em `media/edicao/short-a.mp4`; pôster e seis quadros extraídos do mesmo trabalho.
-  Não substituir pelo vídeo C antes da confirmação dos direitos comerciais do sprite.
-- Apenas o A está apresentado. Não existe cartão B nem promessa de produção futura.
+  Na revisão local, o C foi acrescentado em `media/edicao/short-c.mp4`, com seu pôster.
+- A e C estão apresentados na prévia local. Não existe cartão B nem promessa de produção futura.
+- Os direitos comerciais do sprite do C continuam sem confirmação registrada; a inclusão local
+  solicitada não representa confirmação da licença nem autorização de publicação.
+- Links sociais: YouTube `@FZFDev/shorts`, Instagram `fzfdev/reels/` e TikTok `@pheuk_gamedev`
+  (perfil confirmado diretamente pelo usuário). Consulte `REVISAO_VIDEOS_REDES.md`.
 - As decisões aprovadas pelo usuário prevalecem sobre as pendências do plano histórico
   `LANDING_PAGE_PLANO.md`. Preço, prazo e revisões são definidos no orçamento.
 - Relatório, capturas e instruções de publicação futura: `ENTREGA_EDICAO_DE_VIDEOS.md`.

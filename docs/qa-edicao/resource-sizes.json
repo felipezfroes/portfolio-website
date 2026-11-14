@@ -1,7 +1,7 @@
 {
-  "edicao-de-videos/index.html": 21185,
-  "en/video-editing/index.html": 20886,
-  "css/video-editing.css": 7042,
+  "edicao-de-videos/index.html": 24006,
+  "en/video-editing/index.html": 23646,
+  "css/video-editing.css": 7807,
   "js/video-cards.js": 1288,
   "media/edicao/caption-a.webp": 13430,
   "media/edicao/frame-01.webp": 5004,
@@ -12,6 +12,8 @@
   "media/edicao/frame-06.webp": 6146,
   "media/edicao/short-a-poster.webp": 15170,
   "media/edicao/short-a.mp4": 8604425,
+  "media/edicao/short-c-poster.webp": 12800,
+  "media/edicao/short-c.mp4": 3809286,
   "img/og/og-edicao-de-videos.jpg": 48386,
   "img/og/og-video-editing-en.jpg": 48005
 }

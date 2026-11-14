@@ -35,14 +35,15 @@ for file in ['index.html','en/index.html','edicao-de-videos/index.html','en/vide
  assert p.jsons,file
 ET.parse('sitemap.xml')
 assert not errors,errors
-with open('media/edicao/short-a.mp4','rb') as f:
- atoms=[]
- while (h:=f.read(8)):
-  size,kind=struct.unpack('>I4s',h);atoms.append(kind.decode())
-  if size==1:size=struct.unpack('>Q',f.read(8))[0];f.seek(size-16,1)
-  elif size==0:break
-  else:f.seek(size-8,1)
- assert atoms.index('moov')<atoms.index('mdat'),atoms
+for media in ['media/edicao/short-a.mp4','media/edicao/short-c.mp4']:
+ with open(media,'rb') as f:
+  atoms=[]
+  while (h:=f.read(8)):
+   size,kind=struct.unpack('>I4s',h);atoms.append(kind.decode())
+   if size==1:size=struct.unpack('>Q',f.read(8))[0];f.seek(size-16,1)
+   elif size==0:break
+   else:f.seek(size-8,1)
+  assert atoms.index('moov')<atoms.index('mdat'),atoms
 files=['edicao-de-videos/index.html','en/video-editing/index.html','css/video-editing.css','js/video-cards.js']+[str(p).replace('\\','/') for p in Path('media/edicao').iterdir()]+['img/og/og-edicao-de-videos.jpg','img/og/og-video-editing-en.jpg']
 sizes={f:Path(f).stat().st_size for f in files}
 Path('docs/qa-edicao/resource-sizes.json').write_text(json.dumps(sizes,indent=2),encoding='utf-8')

@@ -1,0 +1,80 @@
+[
+  {
+    "language": "pt",
+    "width": 375,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  },
+  {
+    "language": "pt",
+    "width": 768,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  },
+  {
+    "language": "pt",
+    "width": 1440,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "width": 375,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "width": 768,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "players": 2,
+    "playback_both": true,
+    "ratio_9_16": true,
+    "no_initial_mp4": true,
+    "pause_offscreen": true,
+    "one_at_a_time": true,
+    "social_links": 3,
+    "no_public_remotion": true,
+    "errors": []
+  }
+]
