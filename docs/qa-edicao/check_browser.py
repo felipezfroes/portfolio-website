@@ -79,4 +79,3 @@ with sync_playwright() as p:
  browser.close()
 (out/'browser-results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Six responsive captures and initial-load checks passed.')
-
