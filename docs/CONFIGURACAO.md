@@ -272,3 +272,20 @@ O site tem duas versões independentes e indexáveis, cada uma com suas própria
 - As decisões aprovadas pelo usuário prevalecem sobre as pendências do plano histórico
   `LANDING_PAGE_PLANO.md`. Preço, prazo e revisões são definidos no orçamento.
 - Relatório, capturas e instruções de publicação futura: `ENTREGA_EDICAO_DE_VIDEOS.md`.
+
+## 10. Formulário de orçamento — Formspree (14/11/2026, branch local)
+
+As duas landings passam a usar `#quote-form` e `js/quote-form.js`, com o mesmo endpoint
+`https://formspree.io/f/xnppdwep`. As homes continuam usando `#contact-form` e `js/main.js`.
+O endereço de envio é o `action` do formulário, inclusive sem JavaScript.
+
+Nome/empresa e e-mail são obrigatórios; link, tipo de conteúdo, quantidade, contratação e mensagem
+são opcionais. Assunto e origem são metadados ocultos. Não há status comercial ou banco próprio.
+O aviso de privacidade cita processamento/armazenamento no Formspree e notificação por e-mail.
+
+Esta seção substitui as instruções de formulário da seção 9 **para as landings**. Alterações na
+configuração de Workflow do endpoint podem afetar também as homes. Antes da publicação, conferir
+se mensagem, assunto antigo e prazo não são obrigatórios no servidor e se notificações estão ativas.
+O destinatário real e o plano não foram auditados; nenhum e-mail de teste foi enviado.
+
+Detalhes, limitações, testes e conferências pendentes: [FORMULARIO_ORCAMENTO_FORMSPREE.md](FORMULARIO_ORCAMENTO_FORMSPREE.md).
