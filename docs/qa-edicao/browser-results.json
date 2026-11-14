@@ -1,0 +1,518 @@
+[
+  {
+    "language": "pt",
+    "width": 375,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      }
+    ],
+    "subject": "Edição de vídeos curtos",
+    "extras_visible": true
+  },
+  {
+    "language": "pt",
+    "width": 768,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      }
+    ],
+    "subject": "Edição de vídeos curtos",
+    "extras_visible": true
+  },
+  {
+    "language": "pt",
+    "width": 1440,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      }
+    ],
+    "subject": "Edição de vídeos curtos",
+    "extras_visible": true
+  },
+  {
+    "language": "en",
+    "width": 375,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      }
+    ],
+    "subject": "Short-form video editing",
+    "extras_visible": true
+  },
+  {
+    "language": "en",
+    "width": 768,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      }
+    ],
+    "subject": "Short-form video editing",
+    "extras_visible": true
+  },
+  {
+    "language": "en",
+    "width": 1440,
+    "overflow": false,
+    "errors": [],
+    "initial_video_requests": [],
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "transferSize": 882,
+        "encodedBodySize": 582
+      },
+      {
+        "name": "https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css",
+        "transferSize": 0,
+        "encodedBodySize": 0
+      },
+      {
+        "name": "http://127.0.0.1:8879/styles.css?v=20261104",
+        "transferSize": 46133,
+        "encodedBodySize": 45833
+      },
+      {
+        "name": "http://127.0.0.1:8879/projetos/css/case-study.css?v=20261104",
+        "transferSize": 15610,
+        "encodedBodySize": 15310
+      },
+      {
+        "name": "http://127.0.0.1:8879/css/video-editing.css?v=20261113",
+        "transferSize": 7342,
+        "encodedBodySize": 7042
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/main.js?v=20261104",
+        "transferSize": 14471,
+        "encodedBodySize": 14171
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/short-a-poster.webp",
+        "transferSize": 15470,
+        "encodedBodySize": 15170
+      },
+      {
+        "name": "http://127.0.0.1:8879/js/video-cards.js?v=20261113",
+        "transferSize": 1588,
+        "encodedBodySize": 1288
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-01.webp",
+        "transferSize": 5304,
+        "encodedBodySize": 5004
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-02.webp",
+        "transferSize": 6832,
+        "encodedBodySize": 6532
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-04.webp",
+        "transferSize": 4402,
+        "encodedBodySize": 4102
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-03.webp",
+        "transferSize": 4992,
+        "encodedBodySize": 4692
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-05.webp",
+        "transferSize": 5370,
+        "encodedBodySize": 5070
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/frame-06.webp",
+        "transferSize": 6446,
+        "encodedBodySize": 6146
+      },
+      {
+        "name": "http://127.0.0.1:8879/media/edicao/caption-a.webp",
+        "transferSize": 13730,
+        "encodedBodySize": 13430
+      }
+    ],
+    "subject": "Short-form video editing",
+    "extras_visible": true
+  }
+]

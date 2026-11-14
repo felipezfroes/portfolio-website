@@ -1,0 +1,26 @@
+[
+  {
+    "language": "pt",
+    "playback": true,
+    "pause_offscreen": true,
+    "keyboard": true,
+    "form_validation": true,
+    "mock_success": true,
+    "mock_failure": true,
+    "honeypot": true,
+    "language_switch": true,
+    "real_messages_sent": 0
+  },
+  {
+    "language": "en",
+    "playback": true,
+    "pause_offscreen": true,
+    "keyboard": true,
+    "form_validation": true,
+    "mock_success": true,
+    "mock_failure": true,
+    "honeypot": true,
+    "language_switch": true,
+    "real_messages_sent": 0
+  }
+]

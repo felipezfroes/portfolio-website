@@ -95,4 +95,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://felipezfroes.com/en/projects/relogio-das-consequencias/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://felipezfroes.com/projetos/relogio-das-consequencias/" />
   </url>
+  <url>
+    <loc>https://felipezfroes.com/edicao-de-videos/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipezfroes.com/edicao-de-videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://felipezfroes.com/en/video-editing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://felipezfroes.com/edicao-de-videos/" />
+  </url>
+  <url>
+    <loc>https://felipezfroes.com/en/video-editing/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://felipezfroes.com/edicao-de-videos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://felipezfroes.com/en/video-editing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://felipezfroes.com/edicao-de-videos/" />
+  </url>
 </urlset>
